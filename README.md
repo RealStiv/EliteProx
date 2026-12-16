@@ -25,3 +25,4 @@ Bot de Telegram de alto rendimiento construido en Python (`aiogram` v3 + `aiohtt
 1. Sube este proyecto a tu repositorio de GitHub.
 2. Crea un servicio en **Render** con `Build Command`: `pip install -r requirements.txt` y `Start Command`: `python main.py`.
 3. Configura en **Environment** todas las variables definidas en `.env.example`.
+# EliteProx
